@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey folks, I'm DelightfulGorilla26 🛰️
 
-<!--
-**DelightfulGorilla26/DelightfulGorilla26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · JavaScript & React
 
-Here are some ideas to get you started:
+> Good evening! Diving into TypeScript • PHP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- testing
+- clean code
+- automation
+- `Rust & Linux`
+- `Python & PyTorch`
+- `C++ & Python`
+- `C & Linux`
+- `Python & pandas`
+- `Julia`
+- Speaks Ukrainian, Serbian & a bit of English
+- 🌱 Learning Turkish and Korean
+- 🔭 Currently building a static site generator
+- 📍 Based in Jakarta, Indonesia
+- 💬 Ask me about databases
